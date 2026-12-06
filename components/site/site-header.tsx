@@ -25,7 +25,7 @@ export function SiteHeader() {
 
   return (
     <Navbar
-      collapseBelow="lg"
+      collapseBelow="xl"
       brand={
         <a href={withBase("/")} className="flex items-center gap-3 no-underline" aria-label="Catálogo Solana — início">
           <LogoBlock size="sm">SOL</LogoBlock>
@@ -70,7 +70,7 @@ export function SiteHeader() {
               );
             })}
           </CommandPalette>
-          <ThemeToggle id="tour-theme" className="hidden lg:inline-flex" />
+          <ThemeToggle id="tour-theme" className="hidden xl:inline-flex" />
         </>
       }
       menuFooter={<ThemeToggle className="mt-6" />}
