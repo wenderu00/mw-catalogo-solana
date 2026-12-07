@@ -36,6 +36,11 @@ export function SiteFooter() {
       ]}
       copyright="código MIT · textos CC BY 4.0 · feito com o design system MWDS"
       backToTop={{ href: "#topo" }}
-    />
+    >
+      <p className="max-w-prose text-sm text-ink-muted">
+        Este site não usa cookies. Usa o Microsoft Clarity, que registra cliques, rolagem e uma gravação da navegação, para entender como as páginas são
+        usadas; esses dados vão para a Microsoft.
+      </p>
+    </Footer>
   );
 }
