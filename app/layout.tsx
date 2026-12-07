@@ -9,6 +9,7 @@ import { MotionProvider } from "@/components/ui/motion-provider";
 import { SiteHeader } from "@/components/site/site-header";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SiteTour } from "@/components/site/tour";
+import { Clarity } from "@/components/ui/clarity";
 
 const plexMono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-plex-mono" });
 const plexSans = IBM_Plex_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-plex-sans" });
@@ -43,6 +44,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <Toaster />
           </TooltipProvider>
         </MotionProvider>
+        <Clarity id="zpkjbke6t3" dominio="solana.marciowendell.com.br" />
       </body>
     </html>
   );

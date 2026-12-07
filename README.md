@@ -20,7 +20,10 @@ Para corrigir ou acrescentar um conceito, edite o arquivo da categoria e rode o 
 npm run dev     # desenvolvimento
 npm run lint    # ESLint
 npm run build   # export estático em out/
+npm run e2e     # Playwright contra o out/ (npx playwright install chromium na primeira vez)
 ```
+
+Analytics: Microsoft Clarity (`components/ui/clarity.tsx`, do registry `@marcio`), só em `solana.marciowendell.com.br`. Os E2E garantem que nada sai em localhost; o projeto `producao` aponta o domínio para o servidor local, com o `clarity.ms` interceptado, sem mandar dados.
 
 Deploy: push na `main` roda lint, typecheck e build e, se passarem, publica a imagem (nginx com o `out/`) e atualiza o serviço `solana` na VPS.
 
