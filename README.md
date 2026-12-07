@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Catálogo Solana
 
-## Getting Started
+Catálogo didático, em português, dos conceitos da Solana: contas, programas, transações, consenso, tokens, staking, ferramentas e o ecossistema do usuário. Cada conceito começa com um resumo de uma frase e se aprofunda em camadas, com exemplos de código, ligações entre conceitos, uma trilha de aprendizado e um glossário. Feito com o design system [@mw/ui](https://mwds.marciowendell.com.br).
 
-First, run the development server:
+No ar em https://solana.marciowendell.com.br/.
+
+Conteúdo educativo, não é recomendação financeira. Projeto independente, sem ligação com a Solana Foundation.
+
+## Conteúdo
+
+- `content/concepts/*.ts`: os conceitos, um arquivo por categoria. `content/index.ts` junta tudo e falha o build se um conceito apontar para outro que não existe.
+- `content/categories.ts`: as categorias e a ordem do catálogo.
+- `app/`: catálogo com filtros, página de cada conceito, trilha (o progresso fica no navegador), ferramentas e glossário.
+
+Para corrigir ou acrescentar um conceito, edite o arquivo da categoria e rode o build.
+
+## Comandos
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run dev     # desenvolvimento
+npm run lint    # ESLint
+npm run build   # export estático em out/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Deploy: push na `main` roda lint, typecheck e build e, se passarem, publica a imagem (nginx com o `out/`) e atualiza o serviço `solana` na VPS.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Licença
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Código sob a licença MIT ([LICENSE](LICENSE)). Textos do catálogo sob CC BY 4.0 ([LICENSE-CONTEUDO](LICENSE-CONTEUDO)).

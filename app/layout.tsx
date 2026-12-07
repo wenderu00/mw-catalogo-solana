@@ -15,8 +15,11 @@ const plexSans = IBM_Plex_Sans({ subsets: ["latin"], weight: ["400", "500", "600
 const bricolage = Bricolage_Grotesque({ subsets: ["latin"], weight: ["500", "700", "800"], variable: "--font-bricolage" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://solana.marciowendell.com.br"),
   title: { default: "Catálogo Solana — conceitos explicados", template: "%s · Catálogo Solana" },
   description: "Um catálogo didático dos conceitos da Solana: contas, programas, transações, consenso, tokens, staking e mais.",
+  openGraph: { type: "website", locale: "pt_BR", siteName: "Catálogo Solana" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

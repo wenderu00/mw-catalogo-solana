@@ -6,7 +6,7 @@ export function SiteFooter() {
   return (
     <Footer
       title="Aprenda Solana em camadas."
-      description="Comece pelo resumo de uma frase. Aprofunde só quando quiser. Conteúdo educativo — não é recomendação financeira."
+      description="Comece pelo resumo de uma frase. Aprofunde só quando quiser. Conteúdo educativo, revisado em dezembro de 2026 — não é recomendação financeira. Projeto independente, sem ligação com a Solana Foundation."
       groups={[
         {
           title: "Navegar",
@@ -34,7 +34,7 @@ export function SiteFooter() {
           ],
         },
       ]}
-      copyright="feito com o design system MWDS"
+      copyright="código MIT · textos CC BY 4.0 · feito com o design system MWDS"
       backToTop={{ href: "#topo" }}
     />
   );
